@@ -1,9 +1,8 @@
-# Upstream-skills: houd de bestanden gelijk aan de bron, zodat een update een
-# schone diff geeft.
+# APM-uitvoer: gegenereerd uit .apm/skills, niet formatteren.
+.opencode/skills/
 .agents/skills/
 .claude/skills/
-
-# APM-uitvoer: gegenereerd, niet formatteren.
+.codex/skills/
 apm.lock.yaml
 
 # Varlock-schema gebruikt zijn eigen env-spec-opmaak.

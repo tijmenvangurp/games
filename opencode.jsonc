@@ -126,10 +126,6 @@
   // microsoft/apm#3112 is released.
   "mcp": {
     "servers": {
-      "fallow": {
-        "type": "local",
-        "command": ["corepack", "pnpm", "exec", "fallow-mcp"],
-      },
       "nx": {
         "type": "local",
         "command": ["corepack", "pnpm", "exec", "nx-mcp", "--disableTelemetry", "--no-minimal"],
