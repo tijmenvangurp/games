@@ -24,13 +24,24 @@ tests/               gedeelde Vitest-suites
 
 Elke slice is een eigen Nx-project met een `project.json`, `tsconfig.json` en een public API (`index.ts`). De app importeert via de aliassen `@app/...`, `@pages/...`, `@widgets/...`, `@features/...`, `@entities/...` en `@shared/...`.
 
+## Skills
+
+Een skill-ID heeft precies één eigenaar: de globale harness of deze repo, nooit allebei. Zo overschrijft een oude kopie nooit de actuele skill.
+
+- **Gedeelde skills** komen uit de globale harness. APM deployt ze naar `~/.config/opencode/skills` (89 skills), `~/.claude/skills` en `~/.agents/skills`. De bron is de repo [`tijmenvangurp/harness`](https://github.com/tijmenvangurp/harness). Vendor ze niet in deze repo; werk ze daar bij.
+- **Projectskills** staan in `.apm/skills/<id>/SKILL.md` en zijn eigendom van deze repo: `spellen-adr`, `spellen-audio`, `spellen-deps`, `spellen-game`, `spellen-quality`, `spellen-review`, `spellen-ui` en `research-game`.
+- **Uitvoer is build-output.** Installeer met `apm install --legacy-skill-paths`. Die flag schrijft per client: `.opencode/skills/` voor OpenCode, `.claude/skills/` voor Claude Code en `.codex/skills/` plus `.agents/skills/` voor Codex. Zonder de flag leggen alle doelen hun skills in de gedeelde `.agents/skills/`; OpenCode leest die map wel, maar hij rankt onder `~/.config/opencode/skills`. Een gedeelde skill zou dan de projectversie overschrijven. Die mappen staan in `.gitignore`; commit alleen de bron in `.apm/skills/`. `corepack pnpm run harness:install` gebruikt de flag al.
+- **Volgorde in OpenCode**, van zwak naar sterk: `.claude/skills` < `.agents/skills` < `~/.config/opencode/skills` < `.opencode/skills`. Een gecommitte kopie van een gedeelde skill in `.claude` of `.agents` verliest dus van de globale set: dood gewicht of een onzichtbare override. Daarom zijn die mappen hier build-output.
+
+Een nieuwe projectskill maak je in `.apm/skills/<id>/SKILL.md` en daarna draai je `corepack pnpm run harness:install`.
+
 ## Commando's
 
-`harness:install` vereist de [APM CLI](https://microsoft.github.io/apm/getting-started/installation/); op Debian 12 werkt `uv tool install apm-cli==0.35.0`.
+`harness:install` vereist de [APM CLI](https://microsoft.github.io/apm/getting-started/installation/); op Debian 12 werkt `uv tool install apm-cli==0.39.4`.
 
 ```sh
 corepack pnpm install
-corepack pnpm harness:install  # skills + MCP's voor Claude/Codex
+corepack pnpm harness:install  # projectskills + MCP's
 corepack pnpm env:check        # valideer .env.schema
 corepack pnpm dev              # nx run games:serve
 corepack pnpm build            # output: apps/games/dist

@@ -1,9 +1,3 @@
-[mcp_servers.fallow]
-command = "corepack"
-args = ["pnpm", "exec", "fallow-mcp"]
-
-[mcp_servers.fallow.env]
-
 [mcp_servers.nx]
 command = "corepack"
 args = ["pnpm", "exec", "nx-mcp", "--disableTelemetry", "--no-minimal"]

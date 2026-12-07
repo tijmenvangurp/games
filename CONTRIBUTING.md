@@ -9,7 +9,7 @@ Lees eerst `README.md`, `AGENTS.md` en de relevante ADR's in `docs/adr/`.
 - Node.js 24 (zie `.nvmrc`)
 - Corepack; gebruik daarna `corepack pnpm` voor elk commando
 - Git en een GitHub-account
-- [APM CLI](https://microsoft.github.io/apm/getting-started/installation/) voor de agent-harness; op Debian 12 werkt `uv tool install apm-cli==0.35.0`
+- [APM CLI](https://microsoft.github.io/apm/getting-started/installation/) voor de agent-harness; op Debian 12 werkt `uv tool install apm-cli==0.39.4`
 
 ```sh
 corepack enable
@@ -20,19 +20,26 @@ corepack pnpm dev
 
 ## Agent-harness
 
-De gedeelde skills en MCP's staan in de repo; je hebt ze niet nodig om te
-kunnen bijdragen.
+De projectskills en MCP's staan in de repo; je hebt ze niet nodig om te kunnen
+bijdragen.
 
-- **Skills:** APM leest `apm.yml` en `apm.lock.yaml`. Projectskills staan in
-  `.apm/skills/`; APM deployt ze naar `.agents/skills/` (OpenCode en Codex) en
-  `.claude/skills/` (Claude Code).
+- **Gedeelde skills:** de globale harness bezit ze en APM deployt ze naar
+  `~/.config/opencode/skills`, `~/.claude/skills` en `~/.agents/skills`. De bron
+  is `tijmenvangurp/harness`. Ze staan bewust niet in deze repo.
+- **Projectskills:** APM leest `apm.yml` en `apm.lock.yaml`. De bron staat in
+  `.apm/skills/`; `apm install --legacy-skill-paths` schrijft de uitvoer per
+  client: `.opencode/skills/` (OpenCode), `.claude/skills/` (Claude Code) en
+  `.codex/skills/` plus `.agents/skills/` (Codex). Die mappen zijn build-output
+  en staan in `.gitignore`. Zonder de flag valt alles terug op de gedeelde
+  `.agents/skills/` en rankt OpenCode onder de globale set. Zie `README.md` →
+  **Skills**.
 - **MCP's:** Claude Code leest `.mcp.json`, Codex leest `.codex/config.toml`.
   OpenCode leest `opencode.jsonc`; die blijft handmatig tot APM OpenCode V2
   ondersteunt.
 - **Firecrawl:** de hosted MCP heet `firecrawl-hosted` en gebruikt OAuth. De
   gratis tier geeft 1.000 credits per maand; meld je via `/mcps` aan. Een
   API-key kan ook, maar staat nooit in de repo.
-- **Bijwerken:** `apm update --yes && corepack pnpm run harness:install`.
+- **Bijwerken:** `corepack pnpm run harness:install`.
 - **Geheimen:** houd tokens, `.env`-waarden en persoonsgegevens buiten de repo
   en buiten een prompt.
 

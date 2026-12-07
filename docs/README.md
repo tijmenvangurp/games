@@ -18,7 +18,7 @@ bevat de afspraken, beslissingen en het onderzoek.
 
 ## Beslissingen
 
-- `adr/README.md` — de volledige, genummerde ADR-index (0001–0031).
+- `adr/README.md` — de volledige, genummerde ADR-index (0001–0034).
 - `adr/template.md` — het template voor een nieuwe ADR.
 - `adr/0001-publieke-statische-spellen-app.md` — waarom een aparte publieke, statische repository.
 - `adr/0002-kwaliteitsgate.md` — dezelfde kwaliteitscontroles als `homelab-control`, inclusief de afwijking rond pnpm `minimumReleaseAge`.
@@ -53,6 +53,7 @@ bevat de afspraken, beslissingen en het onderzoek.
 - `adr/0031-vendored-murdoku-engine.md` — de 1:1 MIT-overname, het formatter- en lintbeleid, de coverage- en Fallow-grens en de onderhoudsafspraak.
 - `adr/0032-draaiwerk.md` — Draaiwerk als deterministische tandwielpuzzel, de MIT-port van de involute generator, 33 levels in acht hoofdstukken, de starre as en de landscape-tabletlayout.
 - `adr/0033-meertaligheid-nl-en.md` — i18next met Nederlands als standaard en Engels als keuze, `defineTexts` per slice, de taalknop en waarom voorlezen in het Engels zwijgt.
+- `adr/0034-skill-eigendom.md` — één eigenaar per skill-ID, gedeelde skills uit de globale harness, projectskills in `.apm/skills/` en de APM-uitvoer als build-output.
 
 ## Onderzoek
 

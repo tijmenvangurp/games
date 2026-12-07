@@ -1,6 +1,7 @@
 # Spellen
 
-Lees `AGENTS.md`. Skills staan in `.claude/skills/`; MCP's in `.mcp.json`.
+Lees `AGENTS.md`. Projectskills staan in `.apm/skills/`; MCP's in `.mcp.json`.
+Zie `README.md` → **Skills**.
 
 ## Agent skills
 

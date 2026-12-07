@@ -1,14 +1,5 @@
 {
   "mcpServers": {
-    "fallow": {
-      "type": "stdio",
-      "command": "corepack",
-      "args": [
-        "pnpm",
-        "exec",
-        "fallow-mcp"
-      ]
-    },
     "nx": {
       "type": "stdio",
       "command": "corepack",

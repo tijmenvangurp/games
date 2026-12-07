@@ -43,3 +43,13 @@ apps/games/public/stockfish/
 
 # APM dependencies
 apm_modules/
+
+# APM-uitvoer: gegenereerd uit .apm/skills, nooit committen.
+/.opencode/
+/.claude/
+/.agents/
+/.codex/skills/
+
+# APM schrijft hier de OpenCode MCP's in de V1-vorm; OpenCode V2 leest
+# opencode.jsonc. Dat bestand blijft dus de handmatige bron.
+/opencode.json
