@@ -50,6 +50,3 @@ apm_modules/
 /.agents/
 /.codex/skills/
 
-# APM schrijft hier de OpenCode MCP's in de V1-vorm; OpenCode V2 leest
-# opencode.jsonc. Dat bestand blijft dus de handmatige bron.
-/opencode.json

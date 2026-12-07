@@ -34,12 +34,13 @@ context verrassend is en die uit een echte afweging komt. Kopieer
 | [0026](0026-adaptief-niveaumodel.md)                   | Adaptief niveaumodel en foutvriendelijke feedback              | Accepted                         |
 | [0027](0027-schaakcoordinaten-buiten-het-bord.md)      | Schaakcoördinaten buiten het bord                              | Accepted                         |
 | [0028](0028-ganzenbord.md)                             | Ganzenbord met een hergebruikte klassieke kaart                | Accepted                         |
-| [0029](0029-agent-harness.md)                          | Gedeelde agent-harness met skills en MCP's                     | Partially superseded by ADR 0034 |
+| [0029](0029-agent-harness.md)                          | Gedeelde agent-harness met skills en MCP's                     | Partially superseded by ADR 0035 |
 | [0030](0030-typepret.md)                               | Typepret met react-simple-keyboard en eigen invoerlogica       | Accepted                         |
 | [0031](0031-vendored-murdoku-engine.md)                | 1:1 vendored murdoku-engine en renderlaag                      | Accepted                         |
 | [0032](0032-draaiwerk.md)                              | Draaiwerk als deterministische tandwielpuzzel                  | Accepted                         |
 | [0033](0033-meertaligheid-nl-en.md)                    | Meertaligheid met Nederlands als standaard en Engels als keuze | Proposed                         |
 | [0034](0034-skill-eigendom.md)                         | Eén eigenaar per skill-ID                                      | Accepted                         |
+| [0035](0035-apm-owns-opencode-mcp.md)                  | APM beheert de OpenCode-MCP-configuratie                       | Accepted                         |
 
 Nieuwe beslissingen krijgen een volgend nummer. Werk na het toevoegen zowel
 deze index als `docs/README.md` bij.

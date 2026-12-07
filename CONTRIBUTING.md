@@ -33,9 +33,10 @@ bijdragen.
   en staan in `.gitignore`. Zonder de flag valt alles terug op de gedeelde
   `.agents/skills/` en rankt OpenCode onder de globale set. Zie `README.md` →
   **Skills**.
-- **MCP's:** Claude Code leest `.mcp.json`, Codex leest `.codex/config.toml`.
-  OpenCode leest `opencode.jsonc`; die blijft handmatig tot APM OpenCode V2
-  ondersteunt.
+- **MCP's:** `apm.yml` is de bron. Claude Code leest `.mcp.json`, Codex leest
+  `.codex/config.toml`, OpenCode leest `opencode.json`. APM schrijft die drie
+  bestanden; bewerk de MCP-blokken niet met de hand. `opencode.json` staat in
+  git, want het bevat ook de permissieregels.
 - **Firecrawl:** de hosted MCP heet `firecrawl-hosted` en gebruikt OAuth. De
   gratis tier geeft 1.000 credits per maand; meld je via `/mcps` aan. Een
   API-key kan ook, maar staat nooit in de repo.

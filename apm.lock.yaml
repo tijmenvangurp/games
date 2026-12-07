@@ -500,7 +500,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:49499b10cfc488463cdd578cb0c5b48362032ea07edeece4e285b7f8abe883b6
+  content_hash: sha256:eebcb2ef401f46c8fc39ac286cb3da94113b50ca3fa7dd5e6407b5b63139839a
 - kind: uri
   target: mcp
   value: firecrawl-hosted
@@ -509,7 +509,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a7d28da4f2e4f8570273abcd2b88613dc717064102bbae91c63c9ae2c8441567
+  content_hash: sha256:c41970b6565c682b206625b49dfbb5097749d9f5e261c6aa934eb9f13026d8b3
 - kind: uri
   target: mcp
   value: nx
@@ -518,7 +518,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:8a05297a5f08d7cace960b6abfd4b8ec69585434cf8cc6f71e26655f8a87d837
+  content_hash: sha256:f1597e49c962c3f0bcb1206ae6fe9d9575b878a4416567e168702ae2a7843f0a
 - kind: project-relative
   target: opencode
   value: .opencode/skills/research-game

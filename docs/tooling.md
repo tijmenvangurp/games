@@ -10,7 +10,7 @@ Gebruik geen commando's als:
 NX_DAEMON=false corepack pnpm run build
 ```
 
-Dat werkt technisch, maar de agent-permissieregel in `opencode.jsonc` matcht op `corepack *`. Door de prefix wordt de commando-resource anders en volgt een permission check. Hetzelfde geldt voor andere env-prefixen; daarvoor staan alleen de bewuste uitzonderingen in `opencode.jsonc`.
+Dat werkt technisch, maar de agent-permissieregel in `opencode.json` matcht op `corepack *`. Door de prefix wordt de commando-resource anders en volgt een permission check. Hetzelfde geldt voor andere env-prefixen; daarvoor staan alleen de bewuste uitzonderingen in `opencode.json`.
 
 Gebruik in plaats daarvan gewoon:
 
@@ -60,7 +60,7 @@ corepack pnpm run fallow
 corepack pnpm run build
 ```
 
-`NX_DAEMON=false` is alleen een laatste redmiddel voor een bewuste parallelle run. Het is geen oplossing voor package-installatie en hoeft niet standaard gebruikt te worden. Voor dat laatste redmiddel staat een expliciete allow-regel in `opencode.jsonc`, zodat een bewuste keuze geen prompt oplevert.
+`NX_DAEMON=false` is alleen een laatste redmiddel voor een bewuste parallelle run. Het is geen oplossing voor package-installatie en hoeft niet standaard gebruikt te worden. Voor dat laatste redmiddel staat een expliciete allow-regel in `opencode.json`, zodat een bewuste keuze geen prompt oplevert.
 
 ## Fallow-baseline voor vendored code
 
@@ -109,7 +109,7 @@ De kaders en draaiingen staan in `scripts/build-ganzenbord-event-art.ts`, in pro
 
 Op sommige machines heeft de Playwright-browser extra libraries en fonts nodig.
 Daarvoor staan de prefixen `LD_LIBRARY_PATH=* corepack *` en
-`FONTCONFIG_PATH=* corepack *` expliciet toegestaan in `opencode.jsonc`. Op een
+`FONTCONFIG_PATH=* corepack *` expliciet toegestaan in `opencode.json`. Op een
 normale machine zijn die niet nodig; `scripts/run-playwright.ts` zet ze alleen
 als de mappen bestaan. Gebruik bij voorkeur het bestaande script:
 
