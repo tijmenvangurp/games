@@ -2,9 +2,8 @@
 # Gedeelde skills komen uit de globale harness en staan hier bewust niet in.
 # Zie ADR 0034 en README.md > Skills.
 #
-# MCP's: APM schrijft ze voor Claude en Codex. Voor OpenCode staat de
-# MCP-config nog in opencode.jsonc, omdat APM de V1-vorm schrijft en OpenCode V2
-# mcp.servers leest. Zie microsoft/apm#3112.
+# MCP's: APM schrijft ze voor OpenCode, Claude Code en Codex. OpenCode krijgt de
+# V2-vorm (mcp.servers) sinds APM 0.36.0. Zie microsoft/apm#3112 en ADR 0035.
 name: games
 version: 0.3.0
 description: Agent-harness voor de publieke Spellen-app.

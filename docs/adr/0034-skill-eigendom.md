@@ -1,6 +1,6 @@
 # ADR 0034: Eén eigenaar per skill-ID
 
-- **Status:** Accepted
+- **Status:** Accepted (partially superseded by [ADR 0035](0035-apm-owns-opencode-mcp.md))
 - **Datum:** 2026-12-07
 - **Vervangt deels:** [ADR 0029](0029-agent-harness.md)
 
@@ -61,9 +61,9 @@ is de dubbele bron die dit probleem juist veroorzaakt.
 - De deploy-mappen staan lokaal maar niet in git. Een verse clone maakt ze met
   `corepack pnpm run harness:install`.
 - De lockfile bevat alleen de MCP-afhankelijkheden.
-- APM's OpenCode-MCP-adapter schrijft de V1-vorm naar `opencode.json`. Dat
-  bestand is uitvoer en staat in `.gitignore`; de MCP's voor OpenCode blijven in
-  `opencode.jsonc`.
+- APM's OpenCode-MCP-adapter schrijft de V1-vorm zolang `opencode.json` nog geen
+  `mcp.servers` heeft. Zie [ADR 0035](0035-apm-owns-opencode-mcp.md): sindsdien
+  is `opencode.json` de bron en staat dat bestand in git.
 - Een gedeelde skill uit de repo verwijderen kan niets breken, want de globale
   set is de enige eigenaar van die ID.
 - De bestaande `LICENSES/mattpocock-skills-MIT.txt` en

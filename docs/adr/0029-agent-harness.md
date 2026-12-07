@@ -1,6 +1,6 @@
 # ADR 0029: Gedeelde agent-harness met skills en MCP's
 
-- **Status:** Accepted
+- **Status:** Partially superseded by [ADR 0035](0035-apm-owns-opencode-mcp.md)
 - **Datum:** 2026-11-07
 - **Bouwt voort op:** [ADR 0001](0001-publieke-statische-spellen-app.md), [ADR 0004](0004-nx-monorepo.md)
 
